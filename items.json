@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": 12345678,
+      "name": "VIP",
+      "price": 100,
+      "assetType": "Gamepass"
+    },
+    {
+      "id": 87654321,
+      "name": "Моя рубашка",
+      "price": 5,
+      "assetType": "Shirt"
+    }
+  ]
+}
